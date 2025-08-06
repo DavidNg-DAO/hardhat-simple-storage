@@ -1,13 +1,24 @@
-# Sample Hardhat Project
+# 📦 Hardhat Simple Storage Project
 
-This project demonstrates a basic Hardhat use case. It comes with a sample contract, a test for that contract, and a Hardhat Ignition module that deploys that contract.
+This is a basic smart contract project using Hardhat that:
+- Deploys a `SimpleStorage` contract to a local blockchain
+- Stores a number using `store(uint256)`
+- Retrieves the stored number using `retrieve()`
 
-Try running some of the following tasks:
+## 🚀 Tech Stack
+- Solidity
+- Hardhat
+- JavaScript
 
-```shell
-npx hardhat help
-npx hardhat test
-REPORT_GAS=true npx hardhat test
-npx hardhat node
-npx hardhat ignition deploy ./ignition/modules/Lock.js
-```
+## ✅ Scripts
+- `scripts/deploy.js`: Deploys the contract
+- `scripts/interact.js`: Stores and retrieves values
+
+## 📂 Files
+- `contracts/SimpleStorage.sol`: Solidity contract
+- `scripts`: JS scripts to interact with the contract
+- `test`: Default sample test from Hardhat
+
+---
+
+🔗 **GitHub Repo**: [https://github.com/DavidNg-DAO/hardhat-simple-storage](https://github.com/DavidNg-DAO/hardhat-simple-storage)
